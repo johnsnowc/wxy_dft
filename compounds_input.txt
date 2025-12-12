@@ -1,0 +1,9 @@
+# PubChem爬虫输入文件示例
+# 格式: 标识符类型|标识符值
+# 支持的类型: smiles, inchi
+
+# 示例分子
+smiles|CCO
+smiles|CC(=O)OC1=CC=CC=C1C(=O)O
+smiles|CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+inchi|InChI=1S/C6H12O6/c7-1-2-3(8)4(9)5(10)6(11)12-2/h2-11H,1H2
